@@ -1,1 +1,1 @@
-## Local Oscillator
+**Local Oscillator |** Function, Design, and specs
