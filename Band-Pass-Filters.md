@@ -1,1 +1,1 @@
-## Band Pass Filters
+**Band Pass Filters |** Design choice and reasoning plus test results
