@@ -1,1 +1,1 @@
-## Ground Loop Avoidance
+**Ground Loop Avoidance |** What are ground loops and how we avoid them
