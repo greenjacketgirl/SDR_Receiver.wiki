@@ -1,1 +1,1 @@
-# User Manual
+**User Manual |** Summary of how to operate the device
