@@ -1,1 +1,1 @@
-## Low Pass Filter Design
+**Low Pass Filter Design |** Design, theory, and specs
