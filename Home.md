@@ -1,4 +1,4 @@
-**Home |** What is an SDR Receiver?
+ What is an SDR Receiver?
 
 The primary objective of this project was to serve as a learning opportunity to "how to do an electronics project". The project used to meet this objective was a software defined receiver using a sound card to turn the analog signals received by the antenna into digital ones that can then be demodulated with a computer. This project required us to use mathematical knowledge, computer fluency, and electronics skills to successfully complete it. 
 
