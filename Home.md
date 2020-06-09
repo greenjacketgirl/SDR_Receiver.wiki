@@ -5,9 +5,11 @@ The primary objective of this project was to serve as a learning opportunity to 
 So why design a receiver? A receiver is a practical device that incorporates a large range of electronics concepts relevant to the scope of this class. This design in particular is based off of a superheterodyne receiver. A superheterodyne utilizes the concept of "heterodyning", or the mixing of signals to obtain sum and difference frequencies. This takes place in the mixer (usually a multiplying mixer).   
 
 Received signals from an antenna can be incredibly weak, thus a receiver must be quite sensitive in order to make it possible for the user to hear such a signal. At the same time, a single signal must be picked out from a crowded spectrum where nearby signals may be many times stronger. Therefore the receiver must be very selective. Both of these requirements can be met by the use of superheterodyne receiver structure. A block diagram of the project is shown below. It essentially is comprised of an antenna, bandpass filter, local oscillator, mixer, amplifier, soundcard, and a computer to manipulate the software. The theory of how each of these components work and how we designed them are documented in their respective pages on this wiki.  
+
 ![](https://github.com/greenjacketgirl/SDR_Receiver/blob/master/Photos/blockdiagramforsdrreceiver.png)
 
 
+**Device Specs |** How well does it work?
 
 
 Our initial design specifications were as follows:
@@ -16,5 +18,3 @@ Our initial design specifications were as follows:
 * Tunable range of frequencies greater than 48 kHz
 * Band frequency greater than 540 kHz
 * Spurious signals below 10 uV
-
-**Device Specs |** How well does it work?
