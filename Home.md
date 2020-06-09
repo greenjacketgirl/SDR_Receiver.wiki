@@ -2,8 +2,11 @@
 
 The primary objective of this project was to serve as a learning opportunity to "how to do an electronics project". The project used to meet this objective was a software defined receiver using a sound card to turn the analog signals received by the antenna into digital ones that can then be demodulated with a computer. This project required us to use mathematical knowledge, computer fluency, and electronics skills to successfully complete it. 
 
-A block diagram of the project is shown below. It essentially is comprised of an antenna, bandpass filter, local oscillator, mixer, amplifier, soundcard, and a computer to manipulate the software. The theory of how each of these components work and how we designed them are documented in their respective pages on this wiki.  
+So why design a receiver? A receiver is a practical device that incorporates a large range of electronics concepts relevant to the scope of this class. This design in particular is based off of a superheterodyne receiver. A superheterodyne utilizes the concept of "heterodyning", or the mixing of signals to obtain sum and difference frequencies. This takes place in the mixer (usually a multiplying mixer).   
+
+Received signals from an antenna can be incredibly weak, thus a receiver must be quite sensitive in order to make it possible for the user to hear such a signal. At the same time, a single signal must be picked out from a crowded spectrum where nearby signals may be many times stronger. Therefore the receiver must be very selective. Both of these requirements can be met by the use of superheterodyne receiver structure. A block diagram of the project is shown below. It essentially is comprised of an antenna, bandpass filter, local oscillator, mixer, amplifier, soundcard, and a computer to manipulate the software. The theory of how each of these components work and how we designed them are documented in their respective pages on this wiki.  
 ![](https://github.com/greenjacketgirl/SDR_Receiver/blob/master/Photos/blockdiagramforsdrreceiver.png)
+
 
 
 
