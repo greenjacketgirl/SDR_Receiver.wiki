@@ -1,4 +1,4 @@
- What is an SDR Receiver?
+# What is an SDR Receiver?
 
 The primary objective of this project was to serve as a learning opportunity to "how to do an electronics project". The project used to meet this objective was a software defined receiver using a sound card to turn the analog signals received by the antenna into digital ones that can then be demodulated with a computer. This project required us to use mathematical knowledge, computer fluency, and electronics skills to successfully complete it. 
 
@@ -9,17 +9,3 @@ Received signals from an antenna can be incredibly weak, thus a receiver must be
 ![](https://github.com/greenjacketgirl/SDR_Receiver/blob/master/Photos/blockdiagramforsdrreceiver.png)
 
 
-**Device Specs |** How well does it work?
-
-Our initial design specifications were as follows:
-* Minimum discernible signal less than 1 uV
-* Image rejection over 48 kHz of band greater than 30 dB
-* Tunable range of frequencies greater than 48 kHz
-* Band frequency greater than 540 kHz
-* Spurious signals below 10 uV
-
-Our Results: 
-* Minimum discernible signal determination - input signal of 500uV from digilent analog discovery II then attenuated by 60dB. So that we have a minimum discernable signal of 10^(-60/20)*0.0005 = 0.0000005 = **0.5uV **
-* Image rejection of a little over 30dB ~ **34dB**. But we can adjust it in quisk so that the image is essentially entirely gone. 
-* Currently, the tunable range of frequencies is from **500kHz to 4MHz**
-* An our band frequency is indeed greater than 540kHz with most spurious signal (if not all) below 10uV
